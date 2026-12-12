@@ -4,8 +4,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Rust-14152b?style=for-the-badge&logo=rust&logoColor=ff8a4c">
-  <img src="https://img.shields.io/badge/Dota%202-14152b?style=for-the-badge&logo=steam&logoColor=c9b8ff">
-  <img src="https://img.shields.io/badge/Windows-14152b?style=for-the-badge&logo=windows11&logoColor=7fd0ff">
+  <img src="https://img.shields.io/badge/Dota%202-14152b?style=for-the-badge&logo=dota2&logoColor=ff5a4c">
+  <img src="https://img.shields.io/badge/Windows-14152b?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzdmZDBmZiIgZD0iTTIgMmg5LjV2OS41SDJ6TTEyLjUgMkgyMnY5LjVoLTkuNXpNMiAxMi41aDkuNVYyMkgyek0xMi41IDEyLjVIMjJWMjJoLTkuNXoiLz48L3N2Zz4%3D">
 </p>
 
 ### 🎮 DXT — Dota x Tracker
