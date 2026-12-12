@@ -18,5 +18,5 @@
 
 <p align="center">
   <a href="https://github.com/syedoxe/DXT/releases/latest/download/DXT.zip"><img src="https://github.com/syedoxe/DXT/raw/main/docs/download.png" alt="Скачать DXT" width="360"></a><br>
-  <a href="https://github.com/syedoxe/DXT"><img src="https://img.shields.io/badge/%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0-14152b?style=for-the-badge&logo=github" alt="Страница проекта"></a>
+  <sub><a href="https://github.com/syedoxe/DXT">Страница проекта</a> · <a href="https://github.com/syedoxe/DXT/releases">Все версии</a></sub>
 </p>
