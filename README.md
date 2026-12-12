@@ -8,9 +8,9 @@
   <img src="https://img.shields.io/badge/Windows-14152b?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzdmZDBmZiIgZD0iTTIgMmg5LjV2OS41SDJ6TTEyLjUgMkgyMnY5LjVoLTkuNXpNMiAxMi41aDkuNVYyMkgyek0xMi41IDEyLjVIMjJWMjJoLTkuNXoiLz48L3N2Zz4%3D">
 </p>
 
-### 🎮 DXT — Dota x Tracker
+### 🎮 DXT (Dota x Tracker)
 
-Стата всех 10 игроков в катке Dota 2, лайв-оверлей поверх игры и итоги после каждой игры. Один exe, Windows, бесплатно.
+Показывает стату всех 10 игроков в катке Dota 2, держит оверлей поверх игры и после каждой игры показывает итоги. Под Windows, бесплатно.
 
 <p>
   <a href="https://github.com/syedoxe/DXT"><img src="https://github.com/syedoxe/DXT/raw/main/docs/match.jpg" width="100%" alt="DXT"></a>
