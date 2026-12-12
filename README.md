@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.jpg" alt="syedoxe" width="100%">
+  <img src="banner-syedoxe.jpg" alt="syedoxe" width="100%">
 </p>
 
 <p align="center">
